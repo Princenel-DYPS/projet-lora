@@ -1,0 +1,9 @@
+# Dossiers générés par PlatformIO / VS Code
+.pio/
+.vscode/
+
+# Fichiers système macOS
+.DS_Store
+
+# Sauvegardes locales (contiennent d'anciens identifiants Wi-Fi)
+*.bak
